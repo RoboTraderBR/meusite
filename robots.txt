@@ -1,0 +1,17 @@
+# Robots.txt for Aulas de IA
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://aulasia.com.br/sitemap-index.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
+
+# Disallow admin/private areas (none in static site)
+# Disallow: /api/
+# Disallow: /admin/
+# Disallow: /private/
+
+# Host directive
+Host: https://aulasia.com.br
