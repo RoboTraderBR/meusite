@@ -1,16 +1,434 @@
 ---
+import Layout from '../layouts/Layout.astro';
+
+const pageTitle = 'Aulas de IA - Cursos, Mentoria e Consultoria em Inteligência Artificial';
+const pageDescription = 'Domine a Inteligência Artificial com nossos cursos práticos, mentoria personalizada e consultoria especializada. Transforme sua carreira com IA hoje mesmo.';
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Aulas de IA',
+  url: 'https://aulasia.com.br',
+  description: pageDescription,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: 'https://aulasia.com.br/search?q={search_term_string}',
+    },
+    'query-input': 'required name=search_term_string',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Aulas de IA',
+    logo: {
+      '@type': 'ImageObject',
+      url: 'https://aulasia.com.br/images/logo.png',
+    },
+  },
+};
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title={pageTitle} description={pageDescription} schema={structuredData}>
+  <!-- Hero Section -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+          </svg>
+          Novo: Turmas de Janeiro 2025 com 20% OFF
+        </span>
+
+        <h1 id="hero-title" class="animate-fade-in">
+          Domine a <span class="text-accent">Inteligência Artificial</span> e transforme sua carreira
+        </h1>
+
+        <p class="lead animate-slide-up">
+          Cursos práticos, mentoria individual e consultoria especializada para você dominar Machine Learning, Deep Learning, LLMs e Generative AI. Aprenda com quem vive de IA no dia a dia.
+        </p>
+
+        <div class="hero-actions animate-slide-up">
+          <a href="/servicos/#cursos" class="btn btn-primary btn-lg">
+            Ver Cursos Disponíveis
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="/contato/" class="btn btn-secondary btn-lg">
+            Agendar Conversa Gratuita
+          </a>
+        </div>
+
+        <div class="hero-stats animate-slide-up">
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Alunos Formados</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Projetos Reais</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Satisfação</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Anos de Experiência</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Overview -->
+  <section id="servicos" class="section" aria-labelledby="services-title">
+    <div class="container">
+      <header class="section-header reveal">
+        <span class="section-badge">Nossos Serviços</span>
+        <h2 id="services-title">Soluções completas em <span class="text-accent">Inteligência Artificial</span></h2>
+        <p>Do iniciante ao avançado, oferecemos o caminho ideal para sua jornada em IA</p>
+      </header>
+
+      <div class="services-grid">
+        <article class="service-card reveal" style="transition-delay: 100ms;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12l10 5"/>
+            </svg>
+          </div>
+          <h3 class="service-title" id="cursos">Cursos de IA</h3>
+          <p class="service-description">Aprenda do zero ao avançado com metodologia prática e projetos reais. Turmas pequenas e suporte contínuo.</p>
+          <div class="service-features">
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Machine Learning Fundamentals
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Deep Learning & Neural Networks
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              LLMs & Generative AI
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              MLOps & Deployment
+            </span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay: 200ms;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="service-title" id="mentoria">Mentoria Individual</h3>
+          <p class="service-description">Acompanhamento personalizado 1:1 para acelerar seu aprendizado, revisar projetos e definir sua carreira em IA.</p>
+          <div class="service-features">
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Plano de estudos personalizado
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Code review de projetos reais
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Preparação para entrevistas
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Networking e oportunidades
+            </span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay: 300ms;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="service-title" id="corporativo">Treinamento Corporativo</h3>
+          <p class="service-description">Capacite sua equipe com programas customizados de IA, do nível básico ao avançado, alinhados aos objetivos do negócio.</p>
+          <div class="service-features">
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Curriculum adaptado à empresa
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Workshops hands-on
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Projetos com dados reais da empresa
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Certificação de conclusão
+            </span>
+          </div>
+        </article>
+
+        <article class="service-card reveal" style="transition-delay: 400ms;">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+          <h3 class="service-title" id="consultoria">Consultoria em IA</h3>
+          <p class="service-description">Estratégia, arquitetura e implementação de soluções de IA para resolver problemas reais do seu negócio.</p>
+          <div class="service-features">
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Assessment de maturidade em IA
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Arquitetura de soluções ML
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Otimização de custos e performance
+            </span>
+            <span class="service-feature">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Governança e ética em IA
+            </span>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-12);">
+        <a href="/servicos/" class="btn btn-primary btn-lg">
+          Ver Todos os Serviços
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section id="sobre" class="section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-text reveal">
+          <header class="section-header" style="text-align: left; margin-bottom: var(--space-8);">
+            <span class="section-badge">Quem Somos</span>
+            <h2 id="about-title">Especialistas em <span class="text-accent">Inteligência Artificial</span> com experiência real de mercado</h2>
+          </header>
+          <p>Somos uma equipe de engenheiros e cientistas de dados que trabalham diariamente com IA em produção. Não ensinamos apenas teoria — compartilhamos o que funciona na prática.</p>
+          <p>Nossa missão é democratizar o acesso à Inteligência Artificial de qualidade, formando profissionais preparados para os desafios reais do mercado.</p>
+
+          <div class="about-highlights">
+            <div class="highlight-item reveal">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Experiência em Produção</h4>
+                <p>Modelos rodando em empresas de grande porte</p>
+              </div>
+            </div>
+            <div class="highlight-item reveal">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Metodologia Validada</h4>
+                <p>Abordagem prática testada com centenas de alunos</p>
+              </div>
+            </div>
+            <div class="highlight-item reveal">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Comunidade Ativa</h4>
+                <p>Networking e suporte contínuo após o curso</p>
+              </div>
+            </div>
+            <div class="highlight-item reveal">
+              <div class="highlight-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </div>
+              <div class="highlight-content">
+                <h4>Atualização Constante</h4>
+                <p>Conteúdo sempre alinhado com o estado da arte</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image reveal">
+          <div style="aspect-ratio: 4/3; border-radius: var(--radius-xl); background: linear-gradient(135deg, var(--color-bg-tertiary) 0%, var(--color-bg-card) 100%); display: flex; align-items: center; justify-content: center; border: 1px solid var(--color-border); position: relative; overflow: hidden;">
+            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent-primary)" stroke-width="1.5" style="opacity: 0.3;" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+              <path d="M2 12h20"/>
+              <path d="M6 8h12"/>
+              <path d="M6 16h8"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: var(--space-12);">
+        <a href="/sobre/" class="btn btn-outline btn-lg">
+          Conheça Nossa História
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials section" aria-labelledby="testimonials-title">
+    <div class="container">
+      <header class="section-header reveal">
+        <span class="section-badge">Depoimentos</span>
+        <h2 id="testimonials-title">O que nossos <span class="text-accent">alunos dizem</span></h2>
+        <p>Resultados reais de profissionais que transformaram suas carreiras</p>
+      </header>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card reveal">
+          <div class="testimonial-rating" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"O curso de ML Fundamentals mudou completamente minha carreira. Em 3 meses consegui minha primeira vaga como ML Engineer. A metodologia prática faz toda a diferença."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RC</div>
+            <div class="testimonial-info">
+              <h5>Rafael Costa</h5>
+              <p>ML Engineer na Nubank</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="testimonial-rating" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"A mentoria individual foi o melhor investimento que fiz. O mentor me guiou na transição de Data Analyst para Data Scientist, com revisão de portfolio e preparação para entrevistas."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MS</div>
+            <div class="testimonial-info">
+              <h5>Mariana Santos</h5>
+              <p>Data Scientist na iFood</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div class="testimonial-rating" aria-label="5 de 5 estrelas">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Contratamos o treinamento corporativo para nossa equipe de 20 desenvolvedores. O conteúdo foi adaptado aos nossos casos de uso e o resultado superou expectativas."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AL</div>
+            <div class="testimonial-info">
+              <h5>André Lima</h5>
+              <p>CTO na StartupX</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section section" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-content reveal">
+        <h2 id="cta-title">Pronto para começar sua jornada em <span class="text-accent">Inteligência Artificial</span>?</h2>
+        <p>Agende uma conversa gratuita e descubra o melhor caminho para seus objetivos</p>
+        <div class="hero-actions">
+          <a href="/contato/" class="btn btn-primary btn-lg">
+            Agendar Conversa Gratuita
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href="/servicos/" class="btn btn-outline btn-lg">
+            Ver Cursos e Serviços
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Intersection Observer for scroll animations
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px 0px -100px 0px',
+    threshold: 0.1
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    observer.observe(el);
+  });
+
+  // Header scroll effect
+  const header = document.querySelector('.header');
+  let lastScroll = 0;
+
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+
+    if (currentScroll > 100) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+
+    lastScroll = currentScroll;
+  }, { passive: true });
+</script>

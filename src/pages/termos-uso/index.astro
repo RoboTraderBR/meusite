@@ -1,0 +1,255 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const pageTitle = 'Termos de Uso - Aulas de IA';
+const pageDescription = 'Termos de uso e condições gerais dos serviços da Aulas de IA. Leia atentamente antes de utilizar nossos cursos, mentorias, treinamentos e consultoria.';
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: 'Termos de Uso',
+  description: pageDescription,
+  breadcrumb: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://aulasia.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Termos de Uso', item: 'https://aulasia.com.br/termos-uso/' },
+    ],
+  },
+};
+---
+
+<Layout title={pageTitle} description={pageDescription} schema={structuredData}>
+  <header class="page-header" aria-labelledby="page-title">
+    <div class="container">
+      <nav aria-label="Breadcrumb" class="mb-8">
+        <ol class="flex items-center gap-2 text-sm text-muted" style="justify-content: center;">
+          <li><a href="/" class="hover:text-accent transition-colors">Início</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Termos de Uso</li>
+        </ol>
+      </nav>
+      <h1 id="page-title" class="animate-fade-in">Termos de <span class="text-accent">Uso</span></h1>
+      <p class="animate-slide-up" style="animation-delay: 100ms;">Última atualização: 2 de dezembro de 2025</p>
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="terms-content">
+    <div class="container">
+      <div class="reveal" style="max-width: 800px; margin: 0 auto;">
+        <div class="card" style="padding: var(--space-8); margin-bottom: var(--space-8);">
+          <p class="card-description" style="margin: 0;">Bem-vindo à <strong>Aulas de IA</strong>. Ao acessar e usar o site <a href="https://aulasia.com.br" style="color: var(--color-accent-primary);">aulasia.com.br</a> e nossos serviços, você concorda com estes Termos de Uso. Leia atentamente antes de contratar qualquer serviço.</p>
+        </div>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="definicoes" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">1. Definições</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary);">
+            <li><strong>"Aulas de IA", "nós", "nosso":</strong> Aulas de Inteligência Artificial, empresa responsável pela plataforma e serviços.</li>
+            <li><strong>"Você", "usuário", "aluno", "cliente":</strong> Pessoa física ou jurídica que acessa o site ou contrata nossos serviços.</li>
+            <li><strong>"Serviços":</strong> Cursos, mentorias, treinamentos corporativos, consultoria e quaisquer outros serviços oferecidos.</li>
+            <li><strong>"Plataforma":</strong> Site, área do aluno, materiais didáticos, comunidade e ferramentas associadas.</li>
+            <li><strong>"Conteúdo":</strong> Vídeos, apostilas, códigos, notebooks, slides, projetos e materiais educacionais.</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="aceitacao" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">2. Aceitação dos Termos</h2>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Ao se inscrever em um curso, contratar mentoria, treinamento ou consultoria, ou usar a plataforma, você declara:</p>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• Ter lido, compreendido e concordado com estes Termos</li>
+            <li>• Ter capacidade civil para contratar (maior de 18 anos ou emancipado)</li>
+            <li>• Que as informações fornecidas são verdadeiras, atuais e completas</li>
+            <li>• Concordar com a Política de Privacidade (<a href="/politica-privacidade/" style="color: var(--color-accent-primary);">aulasia.com.br/politica-privacidade/</a>)</li>
+          </ul>
+          <p style="color: var(--color-text-secondary); margin-top: var(--space-4);">Se não concordar, não utilize nossos serviços.</p>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="servicos" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">3. Descrição dos Serviços</h2>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">3.1 Cursos</h3>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary); margin-bottom: var(--space-4);">
+            <li>• Aulas ao vivo (com gravação disponível) e/ou gravadas previamente</li>
+            <li>• Materiais de apoio: slides, notebooks, datasets, códigos, apostilas</li>
+            <li>• Acesso à comunidade exclusiva (Discord/Slack) durante e após o curso</li>
+            <li>• Projetos práticos com feedback dos instrutores</li>
+            <li>• Certificado de conclusão (mediante aprovação nos critérios definidos)</li>
+            <li>• Acesso vitalício às gravações e atualizações futuras do mesmo curso</li>
+          </ul>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">3.2 Mentoria Individual</h3>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary); margin-bottom: var(--space-4);">
+            <li>• Sessões 1:1 via videoconferência (Zoom/Google Meet) com duração contratada</li>
+            <li>• Plano de estudos/carreira personalizado</li>
+            <li>• Code review e feedback técnico em projetos</li>
+            <li>• Suporte assíncrono via WhatsApp/email entre sessões (conforme plano)</li>
+            <li>• Preparação para entrevistas técnicas (conforme plano)</li>
+          </ul>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">3.3 Treinamento Corporativo</h3>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary); margin-bottom: var(--space-4);">
+            <li>• Programa customizado conforme escopo aprovado em proposta comercial</li>
+            <li>• Presencial (in-company) ou remoto ao vivo</li>
+            <li>• Material didático adaptado aos casos de uso da empresa</li>
+            <li>• Projetos hands-on com dados da empresa (sob NDA)</li>
+            <li>• Relatório de resultados e certificados para participantes</li>
+          </ul>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">3.4 Consultoria em IA</h3>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary); margin-bottom: var(--space-4);">
+            <li>• Assessment, arquitetura, implementação e governança de soluções de IA</li>
+            <li>• Escopo, cronograma e entregáveis definidos em contrato/proposta</li>
+            <li>• Código e modelos desenvolvidos: propriedade intelectual conforme contrato</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="inscricao-pagamento" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">4. Inscrição e Pagamento</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• Inscrição efetivada após confirmação de pagamento</li>
+            <li>• Formas: PIX (com desconto), cartão de crédito (até 12x), boleto, transferência, faturamento para empresas (sujeito a aprovação)</li>
+            <li>• Valores em Reais (BRL), incluem impostos aplicáveis</li>
+            <li>• Notas fiscais emitidas conforme legislação (serviços educacionais/consultoria)</li>
+            <li>• Acesso liberado em até 24h úteis após confirmação</li>
+            <li>• Parcelamento no cartão: juros da operadora, não da Aulas de IA</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="cancelamento" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">5. Cancelamento, Reembolso e Garantia</h2>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">5.1 Garantia de 7 dias (Cursos)</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Conforme Art. 49 do CDC (Código de Defesa do Consumidor), você tem <strong>7 dias corridos</strong> a partir da data de liberação do acesso para solicitar cancelamento e reembolso integral, sem justificativa.</p>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Processo: e-mail para <a href="mailto:contato@aulasia.com.br" style="color: var(--color-accent-primary);">contato@aulasia.com.br</a> com assunto "Cancelamento - [Nome do Curso]". Reembolso na mesma forma de pagamento em até 10 dias úteis.</p>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">5.2 Mentoria Individual</h3>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary); margin-bottom: var(--space-4);">
+            <li>• Sessão avulsa: cancelamento gratuito com 24h de antecedência</li>
+            <li>• Pacotes: reembolso proporcional às sessões não realizadas, se solicitado antes da 2ª sessão</li>
+            <li>• Após 2ª sessão: crédito para uso futuro (válido 12 meses)</li>
+          </ul>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">5.3 Treinamento Corporativo e Consultoria</h3>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Conforme contrato/proposta comercial assinada. Geralmente: cancelamento com 30 dias de antecedência para reembolso parcial; menos de 30 dias: crédito para reagendamento.</p>
+
+          <h3 style="font-size: var(--text-xl); margin: var(--space-6) 0 var(--space-3);">5.4 Exceções à Garantia</h3>
+          <p style="color: var(--color-text-secondary);">Não há reembolso se: (a) aluno já acessou mais de 30% do conteúdo do curso; (b) download de materiais completos; (c) emissão de certificado; (d) serviços já prestados (mentoria, consultoria entregue).</p>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="propriedade-intelectual" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">6. Propriedade Intelectual</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• Todo Conteúdo da Plataforma é propriedade exclusiva da Aulas de IA ou licenciado</li>
+            <li>• Licença concedida: uso pessoal, não exclusivo, intransferível, para fins educacionais</li>
+            <li>• <strong>Proibido:</strong> copiar, distribuir, compartilhar credenciais, revender, gravar tela, engenharia reversa, usar comercialmente sem autorização escrita</li>
+            <li>• Projetos/códigos desenvolvidos pelo aluno durante o curso: propriedade do aluno (exceto se usar datasets/propriedade da Aulas de IA)</li>
+            <li>• Trabalhos corporativos/consultoria: IP definido em contrato específico</li>
+            <li>• Violação sujeita a medidas legais (Lei 9.610/98 - Direitos Autorais)</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="conduta" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">7. Conduta do Usuário</h2>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Ao usar a Plataforma e participar da Comunidade, você concorda em NÃO:</p>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary);">
+            <li>• Compartilhar login/senha ou permitir acesso de terceiros</li>
+            <li>• Publicar conteúdo ofensivo, discriminatório, ilegal, spam ou promocional não autorizado</li>
+            <li>• Fazer scraping, crawling, download em massa ou acessar via bots/scripts</li>
+            <li>• Tentar burlar sistemas de segurança, pagamentos ou controle de acesso</li>
+            <li>• Assediar, ameaçar ou violar privacidade de outros membros</li>
+            <li>• Usar a Plataforma para fins ilegais ou não autorizados</li>
+          </ul>
+          <p style="color: var(--color-text-secondary); margin-top: var(--space-4);">Violações podem resultar em suspensão/banimento imediato, sem reembolso, além de medidas legais cabíveis.</p>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="garantias-limitacao" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">8. Garantias e Limitação de Responsabilidade</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• Serviços fornecidos "como estão" e "conforme disponibilidade"</li>
+            <li>• Não garantimos: (a) resultados específicos (emprego, salário, performance de modelos); (b) disponibilidade ininterrupta; (c) ausência de erros/bugs; (d) adequação a propósito específico</li>
+            <li>• Responsabilidade máxima da Aulas de IA: valor pago pelo serviço em questão</li>
+            <li>• Não responsáveis por: danos indiretos, lucros cessantes, perda de dados, decisões baseadas no conteúdo</li>
+            <li>• Aluno é responsável por: backup de seus projetos, validação de código em produção, conformidade legal de suas aplicações</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="vigencia" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">9. Vigência e Término</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• Estes Termos vigoram por tempo indeterminado</li>
+            <li>• Aulas de IA pode suspender/encerrar serviços com 30 dias de aviso prévio (exceto por violação)</li>
+            <li>• Em caso de encerramento: acesso vitalício aos materiais já baixados; reembolso proporcional para serviços não prestados</li>
+            <li>• Cláusulas de PI, confidencialidade, limitação de responsabilidade sobrevivem ao término</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="alteracoes-termos" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">10. Alterações nos Termos</h2>
+          <p style="color: var(--color-text-secondary); margin-bottom: var(--space-4);">Podemos atualizar estes Termos periodicamente. A versão vigente estará sempre em <a href="https://aulasia.com.br/termos-uso/" style="color: var(--color-accent-primary);">aulasia.com.br/termos-uso/</a>.</p>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-2); color: var(--color-text-secondary);">
+            <li>• Alterações materiais: notificação por e-mail (30 dias antes) e aviso no site</li>
+            <li>• Continuidade no uso após alteração = aceitação dos novos termos</li>
+            <li>• Se não concordar: pode cancelar serviços futuros (reembolso proporcional se aplicável)</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-12);">
+          <h2 id="disposicoes-gerais" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">11. Disposições Gerais</h2>
+          <ul style="display: flex; flex-direction: column; gap: var(--space-3); color: var(--color-text-secondary);">
+            <li>• <strong>Lei aplicável:</strong> Legislação brasileira (LGPD, CDC, Código Civil, Lei 9.610/98)</li>
+            <li>• <strong>Foro:</strong> Comarca de São Paulo - SP, com renúncia a qualquer outro</li>
+            <li>• <strong>Independência:</strong> Se uma cláusula for inválida, as demais permanecem</li>
+            <li>• <strong>Não renúncia:</strong> Tolerância não implica novação ou renúncia de direitos</li>
+            <li>• <strong>Cedência:</strong> Aulas de IA pode ceder direitos/obrigações; usuário não pode</li>
+            <li>• <strong>Acordo integral:</strong> Estes Termos + Política de Privacidade + Contrato/Proposta = acordo completo</li>
+          </ul>
+        </article>
+
+        <article style="margin-bottom: var(--space-8);">
+          <h2 id="contato-termos" style="font-size: var(--text-2xl); margin-bottom: var(--space-4);">12. Contato</h2>
+          <address style="font-style: normal; color: var(--color-text-secondary); line-height: var(--leading-relaxed);">
+            <p><strong>Aulas de Inteligência Artificial</strong></p>
+            <p>Av. Paulista, 1000 - 10º andar</p>
+            <p>São Paulo - SP, 01310-100, Brasil</p>
+            <p>E-mail: <a href="mailto:contato@aulasia.com.br" style="color: var(--color-accent-primary);">contato@aulasia.com.br</a></p>
+            <p>Telefone: +55 (11) 99999-9999</p>
+            <p>CNPJ: 00.000.000/0001-00</p>
+          </address>
+        </article>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Intersection Observer for scroll animations
+  const observerOptions = {
+    root: null,
+    rootMargin: '0px 0px -100px 0px',
+    threshold: 0.1
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.reveal').forEach(el => {
+    observer.observe(el);
+  });
+
+  // Table of contents smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
