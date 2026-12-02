@@ -341,7 +341,7 @@ const structuredData = {
             <h3 class="card-title">Qual curso devo fazer primeiro?</h3>
           </div>
           <div class="card-content">
-            <p class="card-description">Se você nunca programou ou não conhece Python, comece pelo <strong>Machine Learning Fundamentals</strong> (inclui módulo de Python). Se já sabe Python e quer ir direto para Deep Learning, o curso de <strong>Deep Learning & Neural Networks</strong> é ideal.</p>
+            <p class="card-description">Se você está começando em IA e automação, comece pelo curso <strong>Iniciante: IA Prática (LLMs, Python, Automação)</strong> (R$ 79,90). Se já domina o básico e quer ir para automação avançada com Antigravity, skills, agentes e CLI, o curso <strong>Avançado: IA Avançada</strong> (R$ 139,90) é ideal.</p>
           </div>
         </article>
 
@@ -451,10 +451,8 @@ const structuredData = {
   if (assuntoParam) {
     const assuntoSelect = document.getElementById('assunto');
     const optionMap: Record<string, string> = {
-      'ml-fundamentals': 'cursos',
-      'deep-learning': 'cursos',
-      'llms-genai': 'cursos',
-      'mlops': 'cursos',
+      'ia-pratica': 'cursos',
+      'ia-avancada': 'cursos',
       'mentoria': 'mentoria',
       'corporativo': 'corporativo',
       'consultoria': 'consultoria',
@@ -469,10 +467,8 @@ const structuredData = {
   const cursoParam = urlParams.get('curso');
   if (cursoParam) {
     const cursoNames: Record<string, string> = {
-      'ml-fundamentals': 'Machine Learning Fundamentals',
-      'deep-learning': 'Deep Learning & Neural Networks',
-      'llms-genai': 'LLMs & Generative AI',
-      'mlops': 'MLOps & ML Engineering',
+      'ia-pratica': 'Iniciante: IA Prática (LLMs, Python, Automação)',
+      'ia-avancada': 'Avançado: IA Avançada (Antigravity, Agentes, Automação)',
     };
     const mensagemTextarea = document.getElementById('mensagem');
     if (mensagemTextarea && !mensagemTextarea.value) {
